@@ -3,6 +3,7 @@
 <p align="center">Al Khobar, Saudi Arabia · Software Engineering graduate, Ural Federal University (2022–2026)</p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/ibrahim-naji-sharaf"><img src="https://img.shields.io/badge/LinkedIn-ibrahim--naji--sharaf-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:hemo.n90@outlook.sa"><img src="https://img.shields.io/badge/Email-hemo.n90%40outlook.sa-0A66C2?style=flat-square&logo=maildotru&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Arabic-Native-2E7D32?style=flat-square" alt="Arabic: native">
   <img src="https://img.shields.io/badge/English-B2-1565C0?style=flat-square" alt="English: B2">
@@ -91,4 +92,4 @@ An Arabic menu site built with vanilla JavaScript: search, image lightbox and mo
 - I use AI coding assistants as part of my workflow, and I review, test and take responsibility for what I ship.
 
 ## Contact
-📧 [hemo.n90@outlook.sa](mailto:hemo.n90@outlook.sa) · 📍 Al Khobar, Saudi Arabia · Open to **Frontend, React, Software Engineer and Junior Full-Stack** roles.
+📧 [hemo.n90@outlook.sa](mailto:hemo.n90@outlook.sa) · 💼 [LinkedIn](https://www.linkedin.com/in/ibrahim-naji-sharaf) · 📍 Al Khobar, Saudi Arabia · Open to **Frontend, React, Software Engineer and Junior Full-Stack** roles.
